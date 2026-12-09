@@ -4,6 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Open API Project</title>
+    <link rel="stylesheet" href="css/index.css">
 </head>
 <body>
     <h1>Weather API</h1>
@@ -12,13 +13,15 @@
     <nav class="navbar">
         <ul class="nav-links">
             <!-- This is a link to my portfolio's HTML landing page' -->
-            <li><a href= "../week-9/index.html"> Portfolio </a></li>
+            <li><a href= "../week-9/index.html"> Back to Portfolio </a></li>
         </ul>
     </nav>
 
     <!-- Creating the buttons to request the diffrent data types -->
-    <button id="weather-button" type="button"> Show Berkeley Current Weather </button>
-    <button type="button"> Fetch Data 2 </button>
+    <div class="buttons">
+        <button id="weather-button" type="button"> Berkeley's Weather </button>
+        <button id="air-quality-button" type="button"> Berkeley's Air Quality </button>
+    </div>
 
     <!-- Creating a shared results area to diplay the fetched data to the user -->
     <section id="api-results">
