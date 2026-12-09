@@ -38,7 +38,7 @@ weatherButton.addEventListener("click", () => {
 
             // Displaying the retrieved data:
             const result = document.getElementById("weather-result")
-            result.innerHTML = `Berkeley's current temperature is <strong>${temp}${units}</strong> as of <strong>${time12}</storng>`;
+            result.innerHTML = `Berkeley's current temperature is <strong>${temp}${units}</strong> as of <strong>${time12}</strong>`;
         })
         .catch(error => {
             console.log('An error occured:', error);
