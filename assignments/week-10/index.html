@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Open API Project</title>
+    <link rel="stylesheet" href="css/index.css">
+</head>
+<body>
+    <h1>Berkeley's Weather Checker</h1>
+
+    <!-- A nav link that takes you back to the portfolio -->
+    <nav class="navbar">
+        <ul class="nav-links">
+            <!-- This is a link to my portfolio's HTML landing page' -->
+            <li><a href= "../week-9/index.html"> Back to Portfolio </a></li>
+        </ul>
+    </nav>
+
+    <!-- Creating the buttons to request the diffrent data types -->
+    <div class="buttons">
+        <button id="weather-button" type="button"> Check Weather </button>
+        <button id="air-quality-button" type="button"> Check Air Quality </button>
+    </div>
+
+    <!-- Creating a shared results area to diplay the fetched data to the user -->
+    <section id="api-results">
+        <h2>Results</h2>
+        <p id="weather-result"></p>
+
+    </section>
+
+<script src="js/index.js"></script>
+</body>
+</html>
