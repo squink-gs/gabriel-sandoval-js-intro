@@ -2,7 +2,7 @@
 
 1. Open the repository’s root folder in VS Code.
 2. With the Live Server extension installed, right-click
-   `assignments/week-10/index.html` and select **Open with Live Server**.
+   `assignments/week-9/index.html` and select **Open with Live Server**.
    You can also launch `assignments/week-9/index.html` the same way and
    click **API Project** in the portfolio navigation.
 
