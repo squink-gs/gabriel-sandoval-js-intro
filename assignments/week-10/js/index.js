@@ -47,7 +47,7 @@ weatherButton.addEventListener("click", () => {
 
 const airQualButton = document.getElementById("air-quality-button")
 airQualButton.addEventListener("click", () => {
-    // GET request for the weather in Berkeley that runs only when the button gets clicked
+    // GET request for the air quality in Berkeley that runs only when the button gets clicked
     fetch('https://air-quality-api.open-meteo.com/v1/air-quality?latitude=37.8716&longitude=-122.2728&current=pm10,pm2_5&timezone=auto')
         .then(response => {
             if(!response.ok) {
