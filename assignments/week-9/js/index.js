@@ -1,5 +1,3 @@
-// const { createElement } = require("react");
-
 // 1. Creatign a footer
 const footer = document.createElement("footer");
 
@@ -71,6 +69,7 @@ messageForm.addEventListener("submit", (event) => {
     messageForm.reset();
 })
 
+// Creating a fetch request to get my repos on GitHub 
 fetch('https://api.github.com/users/squink-gs/repos')
     .then(response => {
         if(!response.ok) {
